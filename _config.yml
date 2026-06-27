@@ -1,0 +1,55 @@
+# Site
+name: "bitbento"
+title: "bitbento blog"
+description: "AI, products, and small business experiments from bitbento."
+logo: 'assets/images/logo.png'
+favicon: 'assets/images/logo.png'
+baseurl: /bitbentoblog
+google_analytics:
+disqus:
+mailchimp-list:
+include: ["_pages"]
+permalink: /:title/
+
+# Authors
+authors:
+  bitbento:
+    name: bitbento
+    display_name: bitbento
+    avatar: 'assets/images/avatar.png'
+    gravatar:
+    email:
+    web:
+    twitter:
+    description: "bitbento records product ideas, AI workflows, and small business experiments."
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+    
+# Pagination 
+paginate: 6
+paginate_path: /page:num/
+    
+# Other
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
+# Adsense
+adsense: "disabled"
+adsense-data-ad-client:
+adsense-data-ad-slot:
+
+# Lazy Images ("enabled" or "disabled")
+lazyimages: "disabled"
+
+exclude: [agent.md, writing-agent.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock]
