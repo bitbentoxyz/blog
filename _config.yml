@@ -2,6 +2,7 @@
 name: "bitbento"
 title: "bitbento blog"
 description: "AI, products, and small business experiments from bitbento."
+url: "https://bitbentoxyz.github.io"
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/logo.png'
 baseurl: /bitbentoblog
