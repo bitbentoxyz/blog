@@ -14,7 +14,7 @@ bundle exec jekyll serve
 GitHub Pages 프로젝트 사이트로 배포할 경우 기본 주소는 다음 형태를 예상합니다.
 
 ```text
-https://bitbentoxyz.github.io/bitbentoblog
+https://bitbentoxyz.github.io/blog
 ```
 
 ## 글 작성
